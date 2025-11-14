@@ -1,6 +1,6 @@
 # Compiled class file
 *.class
-
+.DS_Store
 # Log file
 *.log
 
@@ -22,3 +22,73 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+############################
+#  OS / EDITOR JUNK FILES  #
+############################
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE Settings
+.idea/
+.vscode/
+*.iml
+
+############################
+#        JAVA BACKEND      #
+############################
+
+# Maven
+backend/target/
+backend/*.jar
+backend/*.war
+backend/*.ear
+
+# Gradle
+backend/build/
+backend/.gradle/
+backend/gradle-app.setting
+
+# Logs
+backend/logs/
+backend/*.log
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+############################
+#      REACT FRONTEND      #
+############################
+
+# Node dependencies
+frontend/node_modules/
+
+# Production build
+frontend/build/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Local environment files
+frontend/.env*
+!frontend/.env.example
+
+# Cache files
+frontend/.cache/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/dist/
+
+# Mac OS
+frontend/.DS_Store
+
+############################
+# GLOBAL ENV FILES
+############################
+.env
+.env.*.local
+
